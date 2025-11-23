@@ -10,6 +10,24 @@ body{
     background:#fff;
     overflow-x:hidden;
 }
+#loadScreen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999999;   /* SUPER HIGH */
+}
+
+#loadVideo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
 
 /* ============================= */
 /*           HOME SECTION        */

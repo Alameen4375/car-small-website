@@ -1,3 +1,22 @@
+
+setTimeout(() => {
+    const screen = document.getElementById("loadScreen");
+    const home = document.getElementById("homeContent");
+
+    // Hide loader
+    screen.style.opacity = "0";
+    screen.style.transition = "0.5s ease";
+
+    setTimeout(() => {
+        screen.style.display = "none"; // FULL HIDE
+        home.style.display = "block";
+    }, 500);
+
+}, 2000); // loading time = 2 sec (change if needed)
+
+
+
+
 /* HOME BRAND DATA */
 const homeBrands = [
     { name:"Porsche", logo:"images/porsxhe logo.png", image:"images/porsche1.avif", specs:["2019","160 mph","3.3L","$350,000"], code:"911" },
