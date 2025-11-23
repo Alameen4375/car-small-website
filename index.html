@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Car Brand Showcase</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="style.css">
+<link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+<!-- GSAP -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+</head>
+
+<body>
+
+<!-- ========== HOME SECTION ========== -->
+<section id="home-section">
+
+    <div id="home-brand-logo">
+        <img id="home-brand-logo-img" src="images/porsxhe logo.png">
+    </div>
+
+    <div id="home-watermark">911</div>
+
+    <button id="home-toggle-btn">⏸</button>
+
+    <div id="home-side-nav">
+        <div class="home-dot active" data-i="0"></div>
+        <div class="home-dot" data-i="1"></div>
+        <div class="home-dot" data-i="2"></div>
+        <div class="home-dot" data-i="3"></div>
+    </div>
+
+    <div id="home-image-wrap">
+        <img id="home-car-image" src="images/porsche1.avif">
+    </div>
+
+    <div id="home-stats">
+        <div class="home-stat-card"><h3 id="home-year">2019</h3><p>Year</p></div>
+        <div class="home-stat-card"><h3 id="home-speed">160 mph</h3><p>Top Speed</p></div>
+        <div class="home-stat-card"><h3 id="home-engine">3.3L</h3><p>Engine</p></div>
+        <div class="home-stat-card"><h3 id="home-price">$350,000</h3><p>Price</p></div>
+    </div>
+
+</section>
+
+<!-- ========== ABOUT SECTION ========== -->
+<section id="about-section">
+
+    <div id="about-watermark" class="about-watermark">PORSCHE</div>
+
+    <div id="about-content" class="about-content">
+        <div id="about-brand-tag" class="about-brand-tag">Porsche</div>
+        <div id="about-brand-title" class="about-brand-title">Porsche</div>
+        <div id="about-brand-desc" class="about-brand-desc">
+            Porsche builds luxury and performance cars with advanced technology.
+        </div>
+    </div>
+
+    <div id="about-image-box" class="about-image-box">
+        <img id="about-image" src="images/porsche1.avif">
+    </div>
+
+    <div id="about-dots">
+        <div class="about-dot active" data-i="0"></div>
+        <div class="about-dot" data-i="1"></div>
+        <div class="about-dot" data-i="2"></div>
+        <div class="about-dot" data-i="3"></div>
+    </div>
+
+</section>
+<section>
+  <h1 style="padding-left: 2%; ">Modal Overviwe</h1>
+       <!-- TOP FILTER -->
+    <div id="CrdsFilterBar">
+      <div class="CrdsFilterBtn active" data-filter="all">
+        <div class="CrdsDot"></div>
+        All
+      </div>
+      <div class="CrdsFilterBtn" data-filter="911">
+        <div class="CrdsDot"></div>
+        911
+      </div>
+      <div class="CrdsFilterBtn" data-filter="m4">
+        <div class="CrdsDot"></div>
+        M4
+      </div>
+      <div class="CrdsFilterBtn" data-filter="f8">
+        <div class="CrdsDot"></div>
+        F8
+      </div>
+      <div class="CrdsFilterBtn" data-filter="vf8">
+        <div class="CrdsDot"></div>
+        VF-8
+      </div>
+    </div>
+
+    <!-- CARDS GRID -->
+     
+    <div class="container">
+      <div class="row g-4">
+        <!-- 911 CARD -->
+        <div class="col-12 col-md-6 col-lg-6 CrdsItem" data-type="911">
+          <div class="CrdsCard">
+            <img
+              src="./images/porsche1.avif"
+              class="CrdsImg"
+            />
+            <h3 class="CrdsTitle">Porsche 911</h3>
+
+            <div class="CrdsTags">
+              <span>Gasoline</span>
+              <span>RWD</span>
+              <span>Auto</span>
+            </div>
+
+            <p class="CrdsSpec"><b>3.9s</b> — 0 to 100 km/h</p>
+            <p class="CrdsSpec"><b>450 HP</b> — Power</p>
+            <p class="CrdsSpec"><b>308 km/h</b> — Top Speed</p>
+          </div>
+        </div>
+
+        <!-- M4 CARD -->
+        <div class="col-12 col-md-6 col-lg-6 CrdsItem" data-type="m4">
+          <div class="CrdsCard">
+            <img
+              src="../images/bmw1.png"
+              class="CrdsImg"
+            />
+            <h3 class="CrdsTitle">BMW M4</h3>
+
+            <div class="CrdsTags">
+              <span>3.0 Twin Turbo</span>
+              <span>503 HP</span>
+              <span>RWD</span>
+            </div>
+
+            <p class="CrdsSpec"><b>3.5s</b> — 0 to 100 km/h</p>
+            <p class="CrdsSpec"><b>503 HP</b> — Power</p>
+            <p class="CrdsSpec"><b>290 km/h</b> — Top Speed</p>
+          </div>
+        </div>
+
+        <!-- F8 CARD -->
+        <div class="col-12 col-md-6 col-lg-6 CrdsItem" data-type="f8">
+          <div class="CrdsCard">
+            <img
+              src="../images/ferrari2.png"
+              class="CrdsImg"
+            />
+            <h3 class="CrdsTitle">Ferrari F8</h3>
+
+            <div class="CrdsTags">
+              <span>V8</span>
+              <span>710 HP</span>
+              <span>RWD</span>
+            </div>
+
+            <p class="CrdsSpec"><b>2.9s</b> — 0 to 100 km/h</p>
+            <p class="CrdsSpec"><b>710 HP</b> — Power</p>
+            <p class="CrdsSpec"><b>340 km/h</b> — Top Speed</p>
+          </div>
+        </div>
+
+        <!-- VF-8 CARD -->
+        <div class="col-12 col-md-6 col-lg-6 CrdsItem" data-type="vf8">
+          <div class="CrdsCard">
+            <img
+              src="../images/haas1.png"
+              class="CrdsImg"
+            />
+            <h3 class="CrdsTitle">Haas VF-8</h3>
+
+            <div class="CrdsTags">
+              <span>F1 Hybrid</span>
+              <span>1000+ HP</span>
+              <span>RWD</span>
+            </div>
+
+            <p class="CrdsSpec"><b>1.8s</b> — 0 to 100 km/h</p>
+            <p class="CrdsSpec"><b>1000+ HP</b> — Power</p>
+            <p class="CrdsSpec"><b>350 km/h</b> — Top Speed</p>
+          </div>
+        </div>
+      </div>
+    </div>
+</section>
+<!-- ======================= FOOTER START ======================= -->
+<!-- ===== FOOTER SECTION ===== -->
+<footer class="footer-section">
+
+    <video class="footer-video" autoplay muted loop>
+        <source src="images/footer.mp4" type="video/mp4">
+    </video>
+
+    <div class="footer-content">
+
+        <!-- LEFT TEXT -->
+        <div class="footer-left">
+            <h2>Drive Your Passion</h2>
+            <p>Explore premium automotive brands and curated showcases.</p>
+
+            <div class="footer-icons">
+                <a href="#" class="footer-icon">
+                    <img src="images/portfolio.jpg" alt="">
+                </a>
+                <a href="#" class="footer-icon">
+                    <img src="images/instagram.png" alt="">
+                </a>
+                <a href="#" class="footer-icon">
+                    <img src="images/github.png" alt="">
+                </a>
+                <a href="#" class="footer-icon">
+                    <img src="images/linkedin.png" alt="">
+                </a>
+                <a href="https://wa.me/8870434582" class="footer-icon">
+                    <img src="images/whatsapp.jpeg" alt="">
+                </a>
+            </div>
+        </div>
+
+        <!-- RIGHT FORM -->
+        <div class="footer-right">
+            <input type="email" placeholder="Enter email..." />
+            <button type="button">Send</button>
+        </div>
+    </div>
+
+    <p class="footer-copy">© 2025 Car Showcase | EDUCATION PURPOSE ONLY</p>
+
+</footer>
+
+<!-- JS -->
+<script src="script.js"></script>
+
+</body>
+</html>
